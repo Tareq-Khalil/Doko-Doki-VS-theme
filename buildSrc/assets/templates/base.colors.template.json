@@ -1,0 +1,12 @@
+{
+    "name": "base",
+    "colors": {
+        "constantsColor":"&constantColor&",
+        "parameterColor":"#FFB86C",
+        "comments": "#6272A4",
+        "completionWindowBackground": "&contrastColor&",
+        "quotesColor": "&accentColor&",
+        "otherQuotesColor": "&quotesColor&",
+        "errorColor":"#FF5555"
+    }
+}

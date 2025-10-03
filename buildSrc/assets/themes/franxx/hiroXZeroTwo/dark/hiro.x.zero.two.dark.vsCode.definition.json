@@ -1,0 +1,10 @@
+{
+  "id": "1f9697bd-aec1-49ff-bdb4-c37ef8ace62b",
+  "overrides": {},
+  "laf": {
+    "extends": "dark",
+    "ui": {}
+  },
+  "syntax": {},
+  "colors": {}
+}

@@ -1,0 +1,17 @@
+{
+  "id": "06143cbe-2d51-4423-9a93-73a02c828119",
+  "overrides": {},
+  "laf": {
+    "extends": "dark",
+    "ui": {
+      "list.highlightForeground": "&accentColorBrighter&",
+      "editor.selectionBackground": "&selectionBackground&AA",
+      "quickInput.foreground": "&foregroundColor&",
+      "textLink.foreground": "&editorAccentColor&AA",
+      "textLink.activeForeground": "&editorAccentColor&",
+      "gitDecoration.modifiedResourceForeground": "&editorAccentColor&"
+    }
+  },
+  "syntax": {},
+  "colors": {}
+}

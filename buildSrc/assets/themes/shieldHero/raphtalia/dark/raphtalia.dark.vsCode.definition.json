@@ -1,0 +1,15 @@
+{
+  "id": "df23dabc-61eb-4559-a504-992786964602",
+  "overrides": {},
+  "laf": {
+    "extends": "dark",
+    "ui": {
+      "list.highlightForeground": "&keywordColor&",
+      "textLink.foreground": "&keyColor&AA",
+      "textLink.activeForeground": "&keyColor&",
+      "gitDecoration.modifiedResourceForeground": "&keyColor&"
+    }
+  },
+  "syntax": {},
+  "colors": {}
+}
