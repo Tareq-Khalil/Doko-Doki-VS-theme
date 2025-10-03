@@ -144,17 +144,6 @@ Haikyuu!! (Haikyu!!)
 ### Hinata Shoyo
 ![Hinata Shoyo (Dark)](../screenshots/shoyo_dark_code.png)
 
-
-High School DxD
----
-
-### Rias Gremory
-![Rias Gremory (Dark)](../screenshots/rias_dark_code.png)
-![Rias Gremory (Onyx)](../screenshots/rias_onyx_code.png)
-
-### [Rias Onyx Secondary [Suggestive Content] (Click to view)](../screenshots/rias_onyx_secondary_code.png)
-
-
 Ijiranaide, Nagatoro-san (Don't Toy With Me, Miss Nagatoro)
 ---
 

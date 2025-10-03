@@ -1,12 +1,6 @@
-[![Gitter](https://badges.gitter.im/doki-theme-vscode/community.svg)](https://gitter.im/doki-theme-vscode/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
-
 # Theme Preview
 
 ![Takanashi Rikka Theme](./screenshots/chuunibyou/rikka_dark_code.png)
-
-<div align="center"> 
-    <h3>Code Font <a href="https://rubjo.github.io/victor-mono/">Victor Mono</a></h3>
-</div>
 
 
 # Feature Preview
@@ -48,7 +42,6 @@ You can choose themes based on characters from these various Anime, Manga, or Vi
 - Gate
 - Guilty Crown
 - Haikyu!!
-- High School DxD
 - Jahy-sama Will Not Be Discouraged!
 - Kakegurui
 - Kill La Kill
@@ -247,29 +240,8 @@ I've also supplied a `Show Changelog` action that will bring up the changes in y
 
 If you want to get your workstation set up to work on the plugin,
 then you'll want to check out the [CONTRIBUTING.md](./CONTRIBUTING.md) for instructions on what is needed.
-
-## Theme Requests
-
-If you want your main squeeze to be featured in the Doki Theme suite, feel free to [submit a theme request](https://github.com/doki-theme/doki-master-theme/issues).
-
-## Enjoying the plugin?
-
-Great! I am glad you like it!
-
-Be sure to ⭐ and share it with other weebs!
-
-Also, giving it a good [review on the extension marketplace](https://marketplace.visualstudio.com/items?itemName=unthrottled.doki-theme) will help this plugin become visible to more otaku!
-
-## Contributions?
-
-I think your voice needs to be heard! You probably have good ideas, so feel free to submit your feedback as [an issue](https://github.com/doki-theme/doki-theme-vscode/issues/new).
-
-Help make this plugin better!
+ke this plugin better!
 
 ## [Even more Doki-Theme!](https://doki-theme.unthrottled.io/products)
 
 ---
-
-<div align="center">
-    <img src="https://doki.assets.unthrottled.io/misc/logo_v2.png" ></img>
-</div>

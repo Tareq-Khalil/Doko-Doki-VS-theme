@@ -465,12 +465,7 @@ From the Fate series:
 
 - Astolfo (Dark)
 
-From the Highschool DxD series:
 
-- Rias: Onyx (a darker theme)
-  - 2 Stickers:
-    - A Mild One
-    - A Cultured One
 
 From the Blend S series:
 
@@ -655,8 +650,6 @@ Last addition to the Konosuba series:
 # 3.0.0 [New Themes!]
 
 - Added 5 new themes based on various new characters!
-    - High School DxD:
-        - Rias Gremory (Dark Theme)
     - Sword Art Online:
         - Yuuki Asuna (Light Theme)
     - Lucky Star:

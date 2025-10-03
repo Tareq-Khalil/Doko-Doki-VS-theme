@@ -54,14 +54,14 @@ yarn global upgrade typescript ts-node
 **Get the Master Themes**
 
 Since this theme suite expands across multiple platforms, in order to maintain consistency of the look and feel across
-platforms, there is a [central theme definition repository](https://github.com/doki-theme/doki-master-theme)
+platforms, there is a [central theme definition repository](https://github.com/tareq-khalil/doki-doki-vs-theme)
 
 This repository needs to be cloned as a directory called `masterThemes`. If you are running Linux/MacOS, you can
 run `getMasterThemes.sh` located at the root of this repository. This script does exactly what is required, if you are
 on Windows, have you considered Linux? Just kidding (mostly), you'll need to run this command
 
 ```shell
-git clone https://github.com/doki-theme/doki-master-theme.git masterThemes
+git clone https://github.com/tareq-khalil/doki-doki-vs-theme.git masterThemes
 ```
 
 Your directory structure should have at least these directories, (there will probably be more, but these are the
@@ -142,17 +142,13 @@ When you are running your instance of VSCode, to see your changes to the theme, 
 
 ### Submitting PR
 
-This is an [example of editing existing themes](https://github.com/doki-theme/doki-theme-vscode/pull/69/files).
+This is an [example of editing existing themes](https://github.com/tareq-khalil/doki-doki-vs-theme/pull/2/files).
 
 # Creating New Themes
 
 **IMPORTANT**! Do _not_ create brand new Doki-Themes using Visual Studio code. New themes should be created from the
 original JetBrains plugin which uses all the colors defined. There is also Doki Theme creation assistance provided by
 the IDE as well.
-
-Please follow
-the [theme creation contributions in the JetBrains Plugin repository](https://github.com/doki-theme/doki-theme-jetbrains/blob/main/CONTRIBUTING.md#creating-new-themes)
-for more details on how to build new themes.
 
 ## Creating Themes Required Software
 
@@ -161,59 +157,5 @@ for more details on how to build new themes.
 ## Setup
 
 - Follow the [editing themes setup](#editing-themes-setup)
-- Set up the [doki-build-source](https://github.com/doki-theme/doki-build-source)
+- Set up the [doki-build-source](https://github.com/tareq-khalil/doki-doki-vs-theme-build-source)
 
-
-## Theme Creation Process
-
-This part is mostly automated, for the most part. There is only one script you'll need to run.
-
-### Application specific templates
-
-Once you have a new master theme definitions merged into the default branch, it's now time to generate the application
-specific templates, which allow us to control individual theme specific settings.
-
-You'll want to edit the function used by `buildApplicationTemplate`
-and `appName` [defined here](https://github.com/doki-theme/doki-master-theme/blob/596bbe7b258c65e485257a14887ee9b4e0e8b659/buildSrc/AppThemeTemplateGenerator.ts#L79)
-in your `masterThemes` directory.
-
-In the case of this plugin the `buildApplicationsTemplate` should use the `vsCodeTemplate` and `appName` should
-be `vsCode`.
-
-We need run the `generateTemplates` script. Which will walk the master theme definitions and create the new
-templates in the `<repo-root>/buildSrc/assets/themes` directory (and update existing ones). 
-In the `<your-workspace>/doki-theme-vscode/masterThemes` run this command:
-
-```shell
-yarn generateTemplates
-```
-
-If you added a new anime, you'll need to add
-a [new group mapping](https://github.com/doki-theme/doki-build-source/blob/ee91f334588714473486a9a4b6092e10f0ce4cc1/src/GroupToNameMapping.ts#L3)
-to the Doki Build source. Please see the [handy development setup for more details on what to do](https://github.com/doki-theme/doki-build-source#doki-theme-build-source).
-You'll need to link `doki-build-source` in this plugin's build source.
-
-For clarity, you'll have to run this command in this directory `<your-workspace>/doki-theme-vscode/buildSrc`:
-
-```shell
-yarn link doki-build-source
-```
-
-The code defined in the `buildSrc/src` directory is part of the common Doki Theme construction suite. 
-All other plugins work the same way, just some details change for each plugin, looking at you [doki-theme-web](https://github.com/doki-theme/doki-theme-web).
-This group of code exposes a `buildThemes` node script. 
-
-This script does all the annoying tedious stuff such as:
-
-- Putting the theme definition and command activation in the `package.json`
-- Evaluating the `theme.json` from the templates. See [VSCode Specifics](#vscode-themes-specifics) for more details.
-- Updating the `Show ChangeLog` content in the plugin.
-
-Here are various examples of options currently available:
-
-- [Look and feel composition](https://github.com/doki-theme/doki-theme-vscode/blob/9bdc97a965bc6650a873fa9dbd4575de159bb9bd/buildSrc/assets/themes/quintuplets/miku/dark/miku.dark.vsCode.definition.json#L4)
-- [Color override](https://github.com/doki-theme/doki-theme-vscode/blob/9bdc97a965bc6650a873fa9dbd4575de159bb9bd/buildSrc/assets/themes/killLaKill/satsuki/satsuki.vsCode.definition.json#L11)
-
-Once you have completed all of those steps, you've got all the things available to import your new theme!
-
-[Here is an example pull request that captures all the artifacts from the development process of imported themes](https://github.com/doki-theme/doki-theme-vscode/pull/82/files).
